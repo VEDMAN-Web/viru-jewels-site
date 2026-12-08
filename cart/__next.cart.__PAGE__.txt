@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[9590,["/_next/static/chunks/0fph3u7xk31gx.js","/_next/static/chunks/0p0eylx2kahko.js","/_next/static/chunks/0d3shmwh5_nmn.js","/_next/static/chunks/112pwaq563nw5.js"],"CartView"]
+3:I[97367,["/_next/static/chunks/0fph3u7xk31gx.js","/_next/static/chunks/0p0eylx2kahko.js","/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"bg-pastel-gold min-h-[70vh] py-10 md:py-14","children":["$","div",null,{"className":"mx-auto w-full max-w-[1320px] px-4 sm:px-6 lg:px-10 ","children":["$","$L2",null,{}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/112pwaq563nw5.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"4auIwin13hbrIRmjIl6La"}
+5:null
